@@ -18,7 +18,7 @@ Built with **Power Query, the Excel Data Model, DAX, PivotTables, PivotCharts an
 
 | Path | Contents |
 |---|---|
-| `Upwork Demand and Pricing Dashboard.xlsx` | The full workbook (see the note on file size below) |
+| `Upwork Demand and Pricing Dashboard.xlsx` | The full workbook, attached to the [v1.0 Release](https://github.com/Git-sahilnarula/upwork-demand-pricing-dashboard/releases/tag/v1.0) (95 MB, too large for the repo itself) |
 | `Dashboard.pdf` | One-page PDF export of the dashboard |
 | `power_query/job_skills.m` | Power Query (M) that extracts skills from job titles and builds the model table |
 | `dax_measures.md` | Every DAX measure used, with a short explanation |
@@ -35,7 +35,7 @@ Built with **Power Query, the Excel Data Model, DAX, PivotTables, PivotCharts an
 ## Data
 
 Source: Kaggle, "All Upwork Job Postings" by asaniczka (3 CSV files, 8 columns: title, link, published_date, is_hourly, hourly_low, hourly_high, budget, country).
-The raw data is **not** included here. Please download it from Kaggle and follow its licence.
+Data by asaniczka on Kaggle, licensed under the [ODC Attribution License (ODC-By)](https://opendatacommons.org/licenses/by/1-0/index.html). The workbook in the Release embeds a cleaned copy of this data, so the same attribution applies to it. The raw CSV files are not stored in this repo; download them from Kaggle if you want to rebuild the workbook.
 
 ## Limitations
 
@@ -55,4 +55,4 @@ The raw data is **not** included here. Please download it from Kaggle and follow
 ## Author
 
 Sahil
-LinkedIn: _add your link_
+LinkedIn: https://www.linkedin.com/in/sahilnarula06skn/
